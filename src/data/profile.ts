@@ -15,12 +15,13 @@ export type Profile = {
 };
 
 export const profile: Profile = {
-  name: "링크나무",
-  bio: "내 모든 링크를 한 곳에 🌳",
+  name: "김개발",
+  bio: "그냥 사람",
+  image: "/flower.png",
 };
 
 export const links: LinkItem[] = [
-  { id: "instagram", title: "Instagram", url: "https://instagram.com", icon: "📸" },
+  { id: "matjip", title: "맛집", url: "https://blog.naver.com/jejudukgu-", icon: "🍖" },
   { id: "youtube", title: "YouTube", url: "https://youtube.com", icon: "▶️" },
   { id: "blog", title: "블로그", url: "https://blog.naver.com", description: "개발 · 일상 기록", icon: "✍️" },
   { id: "github", title: "GitHub", url: "https://github.com", icon: "💻" },

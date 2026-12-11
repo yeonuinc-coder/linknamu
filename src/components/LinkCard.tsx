@@ -19,11 +19,11 @@ export function LinkCard({ link }: { link: LinkItem }) {
       target="_blank"
       rel="noopener noreferrer"
       onClick={() => recordClick(link.id)}
-      className="group flex min-h-[4rem] items-center gap-4 rounded-2xl border border-white/60 bg-white/80 p-3 pr-5 shadow-sm backdrop-blur transition hover:-translate-y-0.5 hover:border-emerald-300 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 active:translate-y-0 active:scale-[0.99] dark:border-slate-700/70 dark:bg-slate-800/70 dark:hover:border-emerald-500/60"
+      className="group flex min-h-[4.5rem] items-center gap-4 rounded-3xl border border-white/60 bg-white/40 p-3.5 pr-5 shadow-[0_8px_24px_-12px_rgba(124,58,237,0.25)] backdrop-blur-xl transition duration-300 ease-out hover:-translate-y-px hover:bg-white/55 hover:shadow-[0_12px_28px_-12px_rgba(124,58,237,0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-400 active:translate-y-0 dark:border-white/10 dark:bg-white/[0.06] dark:shadow-[0_8px_24px_-12px_rgba(0,0,0,0.5)] dark:hover:bg-white/[0.1]"
     >
       <span
         aria-hidden
-        className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-emerald-50 text-xl dark:bg-slate-700/70"
+        className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-white/60 text-xl shadow-[inset_0_1px_0_rgba(255,255,255,0.9)] dark:bg-white/10 dark:shadow-none"
       >
         {link.icon ?? "🔗"}
       </span>
@@ -41,7 +41,7 @@ export function LinkCard({ link }: { link: LinkItem }) {
         strokeLinecap="round"
         strokeLinejoin="round"
         aria-hidden
-        className="h-4 w-4 shrink-0 text-slate-400 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-emerald-500"
+        className="h-4 w-4 shrink-0 text-slate-400 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-violet-500 dark:group-hover:text-violet-300"
       >
         <path d="M7 17 17 7" />
         <path d="M8 7h9v9" />

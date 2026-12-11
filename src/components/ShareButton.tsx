@@ -29,7 +29,7 @@ export function ShareButton({ title }: { title: string }) {
         type="button"
         onClick={share}
         aria-label="이 페이지 공유하기"
-        className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white/80 text-slate-600 shadow-sm backdrop-blur transition hover:scale-105 dark:border-slate-700 dark:bg-slate-800/80 dark:text-slate-300"
+        className="flex h-10 w-10 items-center justify-center rounded-full border border-white/60 bg-white/40 text-slate-600 shadow-sm backdrop-blur-xl transition hover:bg-white/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-400 dark:border-white/10 dark:bg-white/[0.06] dark:text-slate-300 dark:hover:bg-white/[0.12]"
       >
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5" aria-hidden>
           <path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7" />

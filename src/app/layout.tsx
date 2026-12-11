@@ -28,8 +28,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="ko" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        {/* Pretendard: 한글·영문 모두 깔끔한 산세리프. 쓰인 글자만 내려받는 dynamic subset 버전 */}
+        <link rel="preconnect" href="https://cdn.jsdelivr.net" crossOrigin="anonymous" />
+        <link
+          rel="stylesheet"
+          crossOrigin="anonymous"
+          href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+        />
       </head>
-      <body className="min-h-screen bg-gradient-to-b from-emerald-50 to-white text-slate-900 antialiased transition-colors dark:from-slate-900 dark:to-slate-950 dark:text-slate-100">
+      <body className="min-h-screen bg-gradient-to-br from-rose-100 via-pink-100 to-violet-200 font-sans text-slate-800 antialiased dark:from-[#2a1424] dark:via-[#24142e] dark:to-[#170f2b] dark:text-slate-100">
         {children}
       </body>
     </html>
