@@ -1,4 +1,4 @@
-﻿import { LinkCard } from "@/components/LinkCard";
+﻿import { LinkList } from "@/components/LinkList";
 import { ProfileHeader } from "@/components/ProfileHeader";
 import { ShareButton } from "@/components/ShareButton";
 import { ThemeToggle } from "@/components/ThemeToggle";
@@ -24,17 +24,7 @@ export default function Home() {
           <ProfileHeader profile={profile} />
         </div>
 
-        <ul className="mt-10 flex flex-col gap-4">
-          {links.map((link, index) => (
-            <li
-              key={link.id}
-              className="animate-fade-up"
-              style={{ animationDelay: `${120 + index * 70}ms` }}
-            >
-              <LinkCard link={link} />
-            </li>
-          ))}
-        </ul>
+        <LinkList links={links} />
 
         <footer className="mt-auto pt-16 text-center text-xs tracking-wide text-slate-500/80 dark:text-slate-400/70">
           <span aria-hidden>🌳</span> 링크나무로 만든 페이지
